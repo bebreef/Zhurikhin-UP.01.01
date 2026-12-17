@@ -60,7 +60,6 @@
                     <WrapPanel x:Name="EditPanel" Visibility="Collapsed" Margin="0,0,0,8">
                         <Button x:Name="AddButton" Visibility="Collapsed" Content="Добавить товар" Click="Add_Click"/>
                         <Button x:Name="DeleteButton" Margin="8,0,0,0" Visibility="Collapsed" Content="Удалить выбранный товар" Click="Delete_Click"/>
-                        <TextBlock Text="Редактирование — двойным щелчком по товару." VerticalAlignment="Center" Margin="8,0"/>
                     </WrapPanel>
                 </StackPanel>
             </StackPanel>

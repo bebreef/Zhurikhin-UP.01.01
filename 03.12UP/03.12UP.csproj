@@ -188,6 +188,7 @@
       <Generator>EntityModelCodeGenerator</Generator>
       <LastGenOutput>Model1.Designer.cs</LastGenOutput>
     </EntityDeploy>
+    <None Include="docs\ER-диаграмма УП 01.04.pdf" />
     <None Include="Model1.edmx.diagram">
       <DependentUpon>Model1.edmx</DependentUpon>
     </None>
@@ -200,7 +201,7 @@
   <ItemGroup>
     <None Include="App.config" />
     <None Include="Database.sql" />
-    <None Include="docs\*.*" />
+    <None Include="docs\Работа приложения.pdf" />
     <Page Include="Pages\OrdersPage.xaml" />
     <Page Include="Windows\OrderEditWindow.xaml" />
     <Compile Include="Pages\OrdersPage.xaml.cs">

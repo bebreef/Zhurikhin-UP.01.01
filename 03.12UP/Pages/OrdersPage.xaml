@@ -18,7 +18,6 @@
             <WrapPanel x:Name="Actions">
                 <Button Content="Добавить заказ" Click="Add_Click"/>
                 <Button Content="Удалить заказ" Margin="8,0" Click="Delete_Click"/>
-                <TextBlock Text="Двойной щелчок — редактировать" VerticalAlignment="Center"/>
             </WrapPanel>
         </DockPanel>
         <Grid Margin="18,16">
