@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="65678e27892141289709c01f2373e73f" Name="Diagram1">
+        <EntityTypeShape EntityType="Model.Categories_" Width="1.5" PointX="0.75" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Manufacturers_" Width="1.5" PointX="0.75" PointY="7.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.OrderProducts_" Width="1.5" PointX="5.25" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Orders_" Width="1.5" PointX="3" PointY="16.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Products_" Width="1.5" PointX="3" PointY="2.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.ProductSizes_" Width="1.5" PointX="5.25" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.PVZs_" Width="1.5" PointX="0.75" PointY="14.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Roles_" Width="1.5" PointX="1.5" PointY="23" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Sizes_" Width="1.5" PointX="3" PointY="9.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Statuses_" Width="1.5" PointX="0.75" PointY="17.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Suppliers_" Width="1.5" PointX="0.75" PointY="9.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.sysdiagrams" Width="1.5" PointX="5.75" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Types_" Width="1.5" PointX="0.75" PointY="11.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Model.Users_" Width="1.5" PointX="0.75" PointY="19.625" IsExpanded="true" />
+        <AssociationConnector Association="Model.FK_Products__Categories_" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_Products__Manufacturers_" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_OrderProducts__Orders_" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_OrderProducts__Products_" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_Orders__PVZs_" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_Orders__Statuses_" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_Orders__Users_" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_Products__Suppliers_" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_Products__Types_" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_ProductSizes__Products_" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_ProductSizes__Sizes_" ManuallyRouted="false" />
+        <AssociationConnector Association="Model.FK_Users__Roles_" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

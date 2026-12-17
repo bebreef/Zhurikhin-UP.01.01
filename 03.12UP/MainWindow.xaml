@@ -1,0 +1,15 @@
+﻿<Window x:Class="_03._12UP.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Обувь"
+        Icon="images/icon.ico"
+        Height="640"
+        Width="940"
+        MinWidth="690"
+        MinHeight="480"
+        WindowStartupLocation="CenterScreen">
+
+    <Frame Navigated="PageChanged" Language="ru-RU" Source="pages/LoginPage.xaml"
+           NavigationUIVisibility="Hidden"/>
+
+</Window>
